@@ -1,4 +1,4 @@
-FROM coady/pylucene:9.12
+FROM coady/pylucene:10
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
